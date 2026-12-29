@@ -2,7 +2,21 @@
 
 Soy ingeniero civil en informática. He desarrollado aplicaciones web, APIs y herramientas para equipos de operación. Mi experiencia abarca desarrollo full stack, automatización y administración de infraestructura Linux en producción.
 
-## Proyectos seleccionados
+## Aplicaciones en línea
+
+### [CotiÁgil](https://cotiagil.cl/)
+
+Aplicación web para emprendedores que reúne la gestión de clientes, la creación de cotizaciones y el seguimiento de visitas y oportunidades comerciales.
+
+### [FurgoÁgil](https://furgoagil.cl/)
+
+Aplicación web para transportistas escolares. Permite administrar fichas de estudiantes, registrar ausencias, consultar la lista del día y gestionar cobros mensuales con recordatorios.
+
+### [MiSubli](https://misubli.cl/)
+
+Tienda de tazas personalizadas con un editor web que permite cargar un diseño y previsualizarlo en 3D antes de hacer un pedido.
+
+## Proyectos profesionales
 
 ### Sistemas territoriales para ANID · Networks
 
@@ -18,7 +32,7 @@ Trabajé en el backend de una plataforma de gestión de dominios integrada con N
 
 ### Heatmap · Haulmer
 
-Desarrollé funcionalidades para un panel de monitoreo de infraestructura. El panel ayudaba al equipo de soporte a detectar problemas en servidores de hosting y consultar la información necesaria para diagnosticar incidentes.
+Desarrollé funcionalidades para un panel de monitoreo de servidores de hosting, con un dashboard en Angular y scripts de recolección en Python. El panel ayudaba al equipo de soporte a revisar señales de infraestructura, detectar anomalías y diagnosticar incidentes.
 
 ### Aplicaciones Java para la USM · Networks
 
